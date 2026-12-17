@@ -1,16 +1,20 @@
-## Hi there 👋
+<h2 align="center">Hi 👋, I'm Haidar Ali Nazari</h2>
 
-<!--
-**HaidarNazari/HaidarNazari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Software Developer | Web Developer</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technologies & Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,python,java,django,postgres&perline=4" />
+</p>
+
+---
+
+### 🚀 About Me
+
+- 🌱 Learning Software Development
+- 💻 Interested in Web Development
+- 🗄️ Interested in Database Design
+- 🔧 Working with Python and Django
